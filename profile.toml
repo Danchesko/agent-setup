@@ -6,6 +6,7 @@ exa-search = ["codex", "claude"]
 grill-me = ["codex", "claude"]
 grilling = ["codex", "claude"]
 wait-what = ["codex", "claude"]
+caveman = ["claude"]
 
 [mcp]
 openaiDeveloperDocs = ["codex"]
