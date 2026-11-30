@@ -2,3 +2,7 @@
 	path = skills/.vendor/mattpocock-skills
 	url = https://github.com/mattpocock/skills.git
 	branch = main
+[submodule "skills/.vendor/caveman"]
+	path = skills/.vendor/caveman
+	url = https://github.com/JuliusBrussee/caveman.git
+	branch = main
