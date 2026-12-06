@@ -1,10 +1,10 @@
 ---
-name: guided-coding
+name: coding-style-guide
 description: Detailed coding guidance for tasks where the user wants more explicit implementation direction, including work with lighter models. Covers pragmatic FP, DRY, YAGNI, configuration boundaries, and proportionate checks.
 disable-model-invocation: true
 ---
 
-# Guided Coding
+# Coding Style Guide
 
 Write the simplest clear implementation that fully meets the current requirement. These are design preferences; project contracts, correctness, and the user's specific instructions take priority.
 

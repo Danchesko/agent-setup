@@ -1,6 +1,6 @@
 [skills]
 clarify = ["codex", "claude"]
-guided-coding = ["codex", "claude"]
+coding-style-guide = ["codex", "claude"]
 handoff = ["codex", "claude"]
 exa-search = ["codex", "claude"]
 grill-me = ["codex", "claude"]
