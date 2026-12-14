@@ -2,6 +2,10 @@
 transport = "http"
 url = "https://developers.openai.com/mcp"
 
+[monid]
+transport = "http"
+url = "https://mcp.monid.ai/v1"
+
 [jira]
 codex_timeouts = { startup_timeout_sec = 60, tool_timeout_sec = 120 }
 transport = "stdio"
